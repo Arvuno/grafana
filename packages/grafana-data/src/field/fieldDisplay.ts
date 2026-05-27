@@ -366,7 +366,7 @@ function getSmartDisplayNameForRow(
 }
 
 /**
- * Palette color modes use series index (field index) which does not work for when displaing rows
+ * Palette color modes use series index (field index) which does not work for when displaying rows
  * So updating seriesIndex here makes the palette color modes work in "All values" mode
  */
 function setIndexForPaletteColor(field: Field, currentLength: number) {

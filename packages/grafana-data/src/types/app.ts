@@ -153,7 +153,7 @@ export enum FeatureState {
   beta = 'beta',
   /** used to mark experimental features with high/unknown risk */
   experimental = 'experimental',
-  /** used to mark features that are in public preview with medium/hight risk */
+  /** used to mark features that are in public preview with medium/high risk */
   privatePreview = 'private preview',
   /** used to mark features that are in public preview with low/medium risk, or as a shared badge for public and private previews */
   preview = 'preview',

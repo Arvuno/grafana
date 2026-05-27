@@ -150,7 +150,7 @@ type SearchParams struct {
 	// required: false
 	// Description:
 	// * `dash-folder` - Search for folder
-	// * `dash-db` - Seatch for dashboard
+	// * `dash-db` - Search for dashboard
 	// Enum: dash-folder,dash-db
 	Type string `json:"type"`
 	// List of dashboard id’s to search for

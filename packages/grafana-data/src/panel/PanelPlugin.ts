@@ -66,7 +66,7 @@ export type PanelScreenshotHandler = (ctx: PanelScreenshotContext) => Promise<Bl
 /** @beta */
 export interface SetFieldConfigOptionsArgs<TFieldConfigOptions = any> {
   /**
-   * Configuration object of the standard field config properites
+   * Configuration object of the standard field config properties
    *
    * @example
    * ```typescript

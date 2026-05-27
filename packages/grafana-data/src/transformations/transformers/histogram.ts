@@ -276,7 +276,7 @@ export function getHistogramFields(frame: DataFrame): HistogramFields | undefine
     let minVals: string[] = [];
     let maxVals: string[] = [];
 
-    // sums of all timstamps per bucket
+    // sums of all timestamps per bucket
     let countVals: number[] = [];
 
     let minVal = '0';
